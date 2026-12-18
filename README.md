@@ -1,6 +1,6 @@
 # 🕌 Islami App (Flutter)
 
-A multi-language Flutter application featuring Quran, Hadith, Sepha, Prayer Times and Islamic reminders with a clean, user-friendly interface.
+An Islamic app with the Quran, Hadith, a Sebha counter, an Islamic radio stream, prayer times and reminders. Arabic and English.
 
 <p align="center">
   <img src="screenshots/islami_app_cover.png" alt="islami_app_cover" width="800" hspace="10" />
@@ -8,25 +8,24 @@ A multi-language Flutter application featuring Quran, Hadith, Sepha, Prayer Time
 
 ---
 
-## 📹 App Demo:
-- watch this video:
+## 📹 App Demo
 
-https://www.loom.com/share/20ad55398e3644c79fa69fcf4e2c8878?sid=cd88f775-c7f2-4448-9676-9ac726aa8a56
+- Watch this video: https://www.loom.com/share/20ad55398e3644c79fa69fcf4e2c8878?sid=cd88f775-c7f2-4448-9676-9ac726aa8a56
 
 ---
 
 ## 🚀 Features
 
-- 👋 Onboarding flow for new users
+- 👋 Onboarding flow for new users.
 - 🏠 Bottom navigation with:
     - Quran
     - Hadith
-    - Sepha
+    - Sebha
     - Radio
     - Prayer Times and Islamic reminders
-- 💾 Save the last suras that the user read
-- 🔍 Search for any sura by its arabic or english name
-- 📻 Listen to the live islamic radio
+- 💾 Remembers the last surah the user read.
+- 🔍 Search for a surah by its Arabic or English name.
+- 📻 Live Islamic radio.
 
 ---
 
@@ -49,7 +48,7 @@ https://www.loom.com/share/20ad55398e3644c79fa69fcf4e2c8878?sid=cd88f775-c7f2-44
   <img src="screenshots/quran2.jpg" alt="quran2" width="200" hspace="10" />
 </p>
 
-### 🕰️ Most Recent
+### 🕰 Most Recent
 
 <p align="center">
   <img src="screenshots/most_recent.jpg" alt="most_recent" width="200" hspace="10" />
@@ -85,3 +84,10 @@ https://www.loom.com/share/20ad55398e3644c79fa69fcf4e2c8878?sid=cd88f775-c7f2-44
 <p align="center">
   <img src="screenshots/prayer_times.jpg" alt="prayer_times" width="200" hspace="10" />
 </p>
+
+---
+
+## 🛠 Tech Stack
+
+- Flutter & Dart
+- Provider (state management)
